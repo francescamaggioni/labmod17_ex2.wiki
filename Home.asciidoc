@@ -61,3 +61,5 @@ https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/19.pn
 Applico CREASE dove necessario.
 https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/20.png
 https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/21.png
+
+Di entrambe le viti ho realizzato una versione ulteriore semplificata che ho inserito all'interno dell'esploso.
