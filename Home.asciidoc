@@ -1,0 +1,63 @@
+## LACK 602.821.86
+### Componente n.1: SOSTEGNO
+L'elemento in considerazione è un parallelepipedo 190x30x4cm con 7 coppie di fori equidistanti. Per poter modellare questo elemento e mantenere i fori equidistanti tra di loro, l'ho  scomposto in 7 quadrati. Ho iniziato a modellare un singolo quadrato creando un box delle corrette dimensioni e inserendo dei loop in modo da definire la posizione dei fori (ottagonali, in modo che applicando il turbosmooth con 3 iterations diventino circolari).
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/00_Elemento1.png
+
+Ho poi creato 7 copie del quadrato e le ho unite usando gli snap, ottenendo uno schema geometrico dal quale partire con la modellazione. 
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/01_Elemento1.png
+
+Di fianco ho creato l'oggetto definitivo con la dimensione orizzontale dimezzata, ricalcando i loop. Con EXTRUDE e SCALE ho creato il dettaglio circolare attorno ai fori. 
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/15.png
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/16.png
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/17.png
+
+Per unire i fori "front" e "back" ho usato BRIDGE. Ho applicato SYMMETRY.
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/02_Elemento1.png
+
+Dove necessario, ho modificato il valore CREASE da 0 a 1 in modo tale che sui bordi selezionati non venisse applicato il turbosmooth.
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/03_Elemento1.png
+
+### Componente n.2: MENSOLA
+La lunghezza delle mensole è la stessa del sostegno e presenta gli stessi fori, quindi per modellare l'elemento uso come riferimento il sostegno creato precedentemente. 
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/04.png
+
+Parto da un box di dimensioni 15x24x4cm e inserisco dei loop per creare un foro e il dettaglio attorno con i comandi EXTRUDE e SCALE. Selezionando il poligono ottagonale, uso il comando BEVEL per creare il foro cilindrico in cui verrà inserita la vite. 
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/05.png
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/06.png
+
+Applico SYMMETRY e infine modifico il CREASE dove necessario.
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/07.png
+
+### Componente n.3: PIASTRA 120942
+Anche per la modellazione di questo elemento metallico ho usato come riferimento il sostegno. 
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/08.png
+
+Creo un box di dimensioni 15x10x0.2cm e inserisco dei loop per definire la posizione dei fori, utilizzo anche i comandi MOVE e SCALE. 
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/09.png
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/10.png
+
+Eliminati i poligoni ottagonali su "front" e "back", creo un foro passante con BRIDGE. 
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/11.png
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/12.png
+
+Applico SYMMETRY.
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/14.png
+
+### Componente n.4: VITE 104323
+Parto da una vite simile a quella presente all'interno del mio mobile trovata all'interno del repository comune. Modifico alcuni dettagli della spirale inserendo nuovi punti (INSERT VERTEX) e collegandoli con il comando CONNECT.
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/22.png
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/23.png
+
+Applico CREASE dove necessario.
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/24.png
+
+### Componente n.5: VITE 109053 
+Inizio la modellazione utilizzando una vite trovata nel repository comune, modifico la punta con il comando SCALE. 
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/18.png
+
+Mantengo la testa a croce della vite ma inserisco 4 dettagli triangolari utilizzando i comandi INSERT VERTEX, CONNECT, BEVEL e MOVE.
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/19.png
+
+Applico CREASE dove necessario.
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/20.png
+https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/21.png
