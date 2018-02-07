@@ -1,4 +1,3 @@
-## LACK 602.821.86
 ### Componente n.1: SOSTEGNO
 L'elemento in considerazione è un parallelepipedo 190x30x4cm con 7 coppie di fori equidistanti. Per poter modellare questo elemento e mantenere i fori equidistanti tra di loro, l'ho  scomposto in 7 quadrati. Ho iniziato a modellare un singolo quadrato creando un box delle corrette dimensioni e inserendo dei loop in modo da definire la posizione dei fori (ottagonali, in modo che applicando il turbosmooth con 3 iterations diventino circolari).
 https://github.com/francescamaggioni/labmod17_ex2/blob/master/img/tutorial/00_Elemento1.png
